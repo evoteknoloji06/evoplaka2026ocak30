@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+websockets
+opencv-python
+ultralytics
+easyocr
+numpy<2.0.0
+requests
+flask
+psutil
+pydantic
+python-multipart
+openpyxl
+xlsxwriter
